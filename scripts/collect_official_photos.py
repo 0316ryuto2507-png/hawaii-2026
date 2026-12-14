@@ -5,7 +5,18 @@ class Parser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.images={}
+        self.candidates=[]
     def handle_starttag(self, tag, attrs):
+        if tag=='img':
+            a=dict(attrs)
+            for k in ('data-src','data-lazy-src','src','data-original'):
+                u=a.get(k,'')
+                if u and not u.startswith('data:') and not re.search(r'logo|icon|sprite|avatar|placeholder|\.svg',u,re.I):
+                    score=0
+                    if re.search(r'burger|steak|food|restaurant|dining|hero|banner|haleiwa|waikiki|gallery|photo|ribeye|sandwich',u+' '+a.get('alt',''),re.I): score+=10
+                    try: score+=min(int(a.get('width','0')),1500)/300
+                    except ValueError: pass
+                    self.candidates.append((score,u))
         if tag=='meta':
             a=dict(attrs)
             key=a.get('property',a.get('name','')).lower()
@@ -35,7 +46,8 @@ class Cards(HTMLParser):
 def fetch(pair):
     query,url=pair
     try:
-        req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; OahuTravelGuide/1.0)'})
+        page={'Avocado burger':'https://kua-ainahawaii.com/haleiwa-burgers/','Grilled beef steak':'https://www.alohasteakhousewaikiki.com/','Steak and seafood':'https://ainasteak.com/'}.get(query,url)
+        req=urllib.request.Request(page,headers={'User-Agent':'Mozilla/5.0 (compatible; OahuTravelGuide/1.0)'})
         with urllib.request.urlopen(req,timeout=15) as r:
             p=Parser()
             p.feed(r.read(2000000).decode(r.headers.get_content_charset() or 'utf-8',errors='replace'))
@@ -43,7 +55,13 @@ def fetch(pair):
                 if key in p.images:
                     img=urllib.parse.urljoin(r.url,p.images[key])
                     if urllib.parse.urlparse(img).scheme=='https':
-                        return query,{'image':img,'source':url}
+                        if not re.search(r'logo|icon|\.svg',img,re.I):
+                            return query,{'image':img,'source':page}
+            for score,raw in sorted(p.candidates,key=lambda x:x[0],reverse=True):
+                if score<1: continue
+                img=urllib.parse.urljoin(r.url,raw)
+                if urllib.parse.urlparse(img).scheme=='https':
+                    return query,{'image':img,'source':page}
     except Exception as e:
         print(query, str(e)[:150])
     return query,None

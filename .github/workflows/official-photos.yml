@@ -1,0 +1,24 @@
+name: Official travel photos
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - index.html
+      - scripts/collect_official_photos.py
+      - .github/workflows/official-photos.yml
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/collect_official_photos.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add official-photos.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh official photo links'
+            git push
+          fi

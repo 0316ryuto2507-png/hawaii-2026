@@ -46,5 +46,41 @@
   "Bishop Museum Honolulu": {
     "image": "https://www.bishopmuseum.org/wp-content/uploads/2024/04/Visit-Bishop-Museum-Page-featured-image.jpg",
     "source": "https://www.bishopmuseum.org/visit/"
+  },
+  "Hawaiian plate lunch": {
+    "image": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/3df50f3224ffaa593e9c947b4f26698f79b20b1525a7c6c3ef7da7b0/media/menus_side_image.7077f229.jpeg",
+    "source": "https://www.rainbowdrivein.com/menu-kapahulu"
+  },
+  "Duke's Waikiki": {
+    "image": "https://www.dukeswaikiki.com/wp-content/uploads/2026/11/26_Gift-Card-Promotion_Pop-Up_R2-1024x768.png",
+    "source": "https://www.dukeswaikiki.com/menus/"
+  },
+  "Haupia pie": {
+    "image": "https://www.tedsbakery.com/wp-content/uploads/2026/11/MAHI-MAHI-SANDWICH.jpg",
+    "source": "https://www.tedsbakery.com/"
+  },
+  "Avocado burger": {
+    "image": "https://kua-ainahawaii.com/wp-content/uploads/2023/09/Haleiwa-Burgers-22.jpg",
+    "source": "https://kua-ainahawaii.com/haleiwa-burgers/"
+  },
+  "Grilled beef steak": {
+    "image": "https://irp.cdn-website.com/53469544/dms3rep/multi/opt/6_alohasteakhouse_giftcard-1920w.png",
+    "source": "https://www.alohasteakhousewaikiki.com/"
+  },
+  "Royal Hawaiian Center": {
+    "image": "https://images.squarespace-cdn.com/content/v1/5fd80073dba154430f784e70/1631315306625-FNY9LVTPFOSL7M8YU6EH/Photo+Mar+13%2C+10+08+30+AM.jpg",
+    "source": "https://www.royalhawaiiancenter.com/shopping"
+  },
+  "Kakaako mural Honolulu": {
+    "image": "https://ourkakaako.com/wp-content/uploads/2025/12/16years-black.gif",
+    "source": "https://ourkakaako.com/directory/"
+  },
+  "Diamond Head Honolulu": {
+    "image": "https://gostateparks.hawaii.gov/images/go-hawaii-state-parks.png",
+    "source": "https://gostateparks.hawaii.gov/diamondhead/about"
+  },
+  "Iolani Palace": {
+    "image": "https://www.iolanipalace.org/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+    "source": "https://www.iolanipalace.org/"
   }
 }

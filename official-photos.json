@@ -35,10 +35,6 @@
     "image": "https://cdn.prod.website-files.com/640dd81ef79becdcd95876c8/66f5ffa01bbdf096891114a3_Tours-Activities-Kualoa.jpg",
     "source": "https://www.kualoa.com/ja-jp/tours-and-activities"
   },
-  "Humpback whale Hawaii": {
-    "image": "https://starofhonolulu.com/wp-content/uploads/2021/09/SOH-Surf-and-Turf.jpg",
-    "source": "https://starofhonolulu.com/whale-watching-cruises-oahu-hawaii-early-bird"
-  },
   "Makapuu lookout": {
     "image": "https://dlnr.hawaii.gov/dsp/files/2019/05/Panorama6-dji102-dji107-scaled-e1689643707605.jpg",
     "source": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/"
@@ -82,5 +78,9 @@
   "Iolani Palace": {
     "image": "https://www.iolanipalace.org/wp-content/plugins/revslider/public/assets/assets/dummy.png",
     "source": "https://www.iolanipalace.org/"
+  },
+  "Ocean Intrigue E Sea Diver": {
+    "image": "https://eseadiver.com/real/boat-side.webp",
+    "source": "https://eseadiver.com/tours/waikiki-whale-watching"
   }
 }

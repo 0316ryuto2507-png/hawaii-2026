@@ -44,7 +44,7 @@
     "source": "https://www.bishopmuseum.org/visit/"
   },
   "Hawaiian plate lunch": {
-    "image": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/3df50f3224ffaa593e9c947b4f26698f79b20b1525a7c6c3ef7da7b0/media/menus_side_image.7077f229.jpeg",
+    "image": "https://static.parastorage.com/services/restaurant-menus-showcase-ooi/71c3b76eaa8adbe71ccb3a1544e35d61d308e877a5efb81b30fac9e7/media/menus_side_image.7077f229.jpeg",
     "source": "https://www.rainbowdrivein.com/menu-kapahulu"
   },
   "Duke's Waikiki": {
@@ -60,7 +60,7 @@
     "source": "https://kua-ainahawaii.com/haleiwa-burgers/"
   },
   "Grilled beef steak": {
-    "image": "https://irp.cdn-website.com/53469544/dms3rep/multi/opt/6_alohasteakhouse_giftcard-1920w.png",
+    "image": "https://irp.cdn-website.com/53469544/dms3rep/multi/opt/AlohaSteakHouse_HolidayMenu_1-1920w.png",
     "source": "https://www.alohasteakhousewaikiki.com/"
   },
   "Royal Hawaiian Center": {
@@ -82,5 +82,9 @@
   "Ocean Intrigue E Sea Diver": {
     "image": "https://eseadiver.com/real/aerial.webp",
     "source": "https://eseadiver.com/tours/waikiki-whale-watching"
+  },
+  "Spam musubi": {
+    "image": "https://jp.iyasumehawaii.com/wp-content/uploads/2019/12/a99b6df49d2c72ca8558431212dcf092.png",
+    "source": "https://jp.iyasumehawaii.com/"
   }
 }

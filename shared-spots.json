@@ -62,5 +62,13 @@
     "website": "",
     "photo": "",
     "desc": "ノースショアのウミガメが休息することで知られるビーチ。ウミガメには近づきすぎず観察を。"
+  },
+  {
+    "name": "ラニカイビーチ",
+    "url": "https://www.google.com/maps/search/?api=1&query=21.392222%2C-157.715",
+    "cat": "activity",
+    "website": "https://www.honolulu.gov/dts/wp-content/uploads/sites/45/2025/06/Lanikai-Transportation-Management-Plan_final.pdf",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Lanikai_Beach_(53312032257).jpg/1280px-Lanikai_Beach_(53312032257).jpg",
+    "desc": "カイルアの白砂とターコイズブルーの海が美しいビーチ。沖合のモクルア諸島を望める。専用駐車場がないため、現地の駐車規制に注意。写真：Raita Futo（Wikimedia Commons、CC BY 2.0、[https://creativecommons.org/licenses/by/2.0/、元画像](https://creativecommons.org/licenses/by/2.0/%E3%80%81%E5%85%83%E7%94%BB%E5%83%8F) [https://commons.wikimedia.org/wiki/File:Lanikai\\_Beach\\_(53312032257).jpg）。](<https://commons.wikimedia.org/wiki/File:Lanikai_Beach_(53312032257).jpg%EF%BC%89%E3%80%82>)"
   }
 ]

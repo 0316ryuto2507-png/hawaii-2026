@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "name": "ALOHAな横断歩道",
+    "url": "https://maps.app.goo.gl/c8SANiJgoQasXyxF8",
+    "cat": "activity",
+    "website": "",
+    "photo": "",
+    "desc": "ハワイカイの住宅街にあるALOHAの文字を描いた横断歩道。交通と近隣住民に配慮して見学を。"
+  },
+  {
+    "name": "Off the Hook Poke Market",
+    "url": "https://maps.app.goo.gl/zitbhY1Y1VTW93EA9",
+    "cat": "food",
+    "website": "https://www.offthehookpokemarket.com/",
+    "photo": "",
+    "desc": "マノア地区のポケ専門店。新鮮な魚を使ったポケボウルを楽しめる。"
+  },
+  {
+    "name": "ココ・クレーター・レイルウェイ・トレイル",
+    "url": "https://maps.app.goo.gl/2zzAdeCDP8NTYmp9A",
+    "cat": "activity",
+    "website": "https://kokonutkoalition.org/",
+    "photo": "https://kokonutkoalition.org/wp-content/uploads/2026/02/koko1.jpg",
+    "desc": "旧鉄道の急な階段を登るハイキングコース。山頂から東オアフの景色を望める。"
+  },
+  {
+    "name": "ジョバンニ・シュリンプ・トラック（ハレイワ）",
+    "url": "https://maps.app.goo.gl/b1WWvuTqdh2USp9M9",
+    "cat": "food",
+    "website": "https://giovannisshrimptruck.com/locations/haleiwa/",
+    "photo": "https://giovannisshrimptruck.com/wp-content/uploads/2026/10/location-haleiwa-fallback-1024x683.jpg",
+    "desc": "ノースショアのハレイワにあるガーリックシュリンプのフードトラック。"
+  },
+  {
+    "name": "ドール・プランテーション",
+    "url": "https://maps.app.goo.gl/JDshhkSVnFan1Njt9",
+    "cat": "activity",
+    "website": "https://www.doleplantation.com/",
+    "photo": "https://www.doleplantation.com/wp-content/uploads/2026/08/DP_Tour_LoveLock-01-2.jpg",
+    "desc": "パイナップル農園の観光施設。列車ツアーや庭園、迷路、ドールソフトクリームを楽しめる。"
+  },
+  {
+    "name": "モアナルア・ガーデン",
+    "url": "https://maps.app.goo.gl/k3ofuMYSDgk6xeMM8",
+    "cat": "activity",
+    "website": "https://www.moanaluagardens.com/",
+    "photo": "https://images.squarespace-cdn.com/content/v1/5b7cba99cc8fed7e96d45a37/1589251014214-SD9VPNLUA0TFAZ87XMKO/04%2Bmoanalua_gardens1.jpg",
+    "desc": "日立のCMで知られる大きなモンキーポッドの木がある庭園。"
+  },
+  {
+    "name": "ラニアケア・ビーチ",
+    "url": "https://maps.app.goo.gl/WN5vZYkrvSm55hrF9",
+    "cat": "activity",
+    "website": "",
+    "photo": "",
+    "desc": "ノースショアのウミガメが休息することで知られるビーチ。ウミガメには近づきすぎず観察を。"
+  }
+]
